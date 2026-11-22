@@ -1,8 +1,8 @@
 scholar_id: hSe42z0AAAAJ
-last_updated: '2026-11-15'
+last_updated: '2026-11-22'
 auto_updated: true
 stats:
-  total_citations: 1352
+  total_citations: 1365
   citations_since_2020: 0
   h_index: 9
   h_index_since_2020: 0
@@ -13,12 +13,11 @@ top_cited:
   authors: Steven Hicks; I. Strümke; V. Thambawita; Malek Hammou; M. Riegler et al.
   venue: Scientific Reports
   year: 2021
-  citations: 949
+  citations: 954
   scholar_url: https://scholar.google.com/scholar?q=On+evaluation+metrics+for+medical+applications+of+artificial+intelligence
 - title: 'Impact of Image Resolution on Deep Learning Performance in Endoscopy Image
     Classification: An Experimental Study Using a Large Dataset of Endoscopic Images'
-  authors: V. Thambawita; I. Strümke; Steven Hicks; P. Halvorsen; Sravanthi Parasa
-    et al.
+  authors: V. Thambawita; I. Strümke; Steven Hicks; P. Halvorsen; S. Parasa et al.
   venue: Diagnostics
   year: 2021
   citations: 130
@@ -28,7 +27,7 @@ top_cited:
   authors: Steven Hicks; J. Isaksen; V. Thambawita; J. Ghouse; G. Ahlberg et al.
   venue: Scientific Reports
   year: 2021
-  citations: 82
+  citations: 83
   scholar_url: https://scholar.google.com/scholar?q=Explaining+deep+neural+networks+for+knowledge+discovery+in+electrocardiogram+ana
 - title: 'Kvasir-VQA: A Text-Image Pair GI Tract Dataset'
   authors: Sushant Gautam; A. Storås; Cise Midoglu; Steven Hicks; V. Thambawita et
@@ -56,11 +55,11 @@ top_cited:
   scholar_url: https://scholar.google.com/scholar?q=Synthesizing+a+Talking+Child+Avatar+to+Train+Interviewers+Working+with+Maltreate
 - title: Evaluating the feasibility of 12-lead electrocardiogram reconstruction from
     limited leads using deep learning
-  authors: Oriana Presacan; Alexandru Dorobanţiu; Jonas L. Isaksen; Tobias Willi;
-    Claus Graff et al.
+  authors: Oriana Presacan; Alexandru Dorobanţiu; J. Isaksen; Tobias Willi; C. Graff
+    et al.
   venue: Communications Medicine
   year: 2025
-  citations: 20
+  citations: 22
   scholar_url: https://scholar.google.com/scholar?q=Evaluating+the+feasibility+of+12-lead+electrocardiogram+reconstruction+from+limi
 - title: AI-Based Video Clipping of Soccer Events
   authors: J. O. Valand; Haris Kadragic; Steven Hicks; V. Thambawita; Cise Midoglu
@@ -71,18 +70,18 @@ top_cited:
   scholar_url: https://scholar.google.com/scholar?q=AI-Based+Video+Clipping+of+Soccer+Events
 - title: 'GridHTM: Grid-Based Hierarchical Temporal Memory for Anomaly Detection in
     Videos'
-  authors: V. Monakhov; V. Thambawita; P. Halvorsen; M. Riegler
+  authors: Vladimir Monakhov; V. Thambawita; P. Halvorsen; M. Riegler
   venue: Italian National Conference on Sensors
   year: 2023
   citations: 12
   scholar_url: https://scholar.google.com/scholar?q=GridHTM:+Grid-Based+Hierarchical+Temporal+Memory+for+Anomaly+Detection+in+Videos
 - title: 'DenPAR: Annotated Intra-Oral Periapical Radiographs Dataset for Machine
     Learning'
-  authors: S. Rasnayaka; Dhanushka Leuke Bandara; Amali Jayasundara; R. Jayasinghe;
-    Chathura Wimalasiri et al.
+  authors: S. Rasnayaka; D. Leuke Bandara; Amali Jayasundara; R. Jayasinghe; Chathura
+    Wimalasiri et al.
   venue: Scientific Data
   year: 2025
-  citations: 9
+  citations: 10
   scholar_url: https://scholar.google.com/scholar?q=DenPAR:+Annotated+Intra-Oral+Periapical+Radiographs+Dataset+for+Machine+Learning
 highlights:
 - icon: fa-solid fa-database
