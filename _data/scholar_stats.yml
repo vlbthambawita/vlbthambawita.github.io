@@ -1,10 +1,10 @@
 scholar_id: hSe42z0AAAAJ
-last_updated: '2026-11-22'
+last_updated: '2026-11-29'
 auto_updated: true
 stats:
-  total_citations: 1365
+  total_citations: 1375
   citations_since_2020: 0
-  h_index: 9
+  h_index: 10
   h_index_since_2020: 0
   i10_index: 0
   i10_index_since_2020: 0
@@ -13,7 +13,7 @@ top_cited:
   authors: Steven Hicks; I. Strümke; V. Thambawita; Malek Hammou; M. Riegler et al.
   venue: Scientific Reports
   year: 2021
-  citations: 954
+  citations: 958
   scholar_url: https://scholar.google.com/scholar?q=On+evaluation+metrics+for+medical+applications+of+artificial+intelligence
 - title: 'Impact of Image Resolution on Deep Learning Performance in Endoscopy Image
     Classification: An Experimental Study Using a Large Dataset of Endoscopic Images'
@@ -59,7 +59,7 @@ top_cited:
     et al.
   venue: Communications Medicine
   year: 2025
-  citations: 22
+  citations: 23
   scholar_url: https://scholar.google.com/scholar?q=Evaluating+the+feasibility+of+12-lead+electrocardiogram+reconstruction+from+limi
 - title: AI-Based Video Clipping of Soccer Events
   authors: J. O. Valand; Haris Kadragic; Steven Hicks; V. Thambawita; Cise Midoglu
@@ -81,7 +81,7 @@ top_cited:
     Wimalasiri et al.
   venue: Scientific Data
   year: 2025
-  citations: 10
+  citations: 11
   scholar_url: https://scholar.google.com/scholar?q=DenPAR:+Annotated+Intra-Oral+Periapical+Radiographs+Dataset+for+Machine+Learning
 highlights:
 - icon: fa-solid fa-database
