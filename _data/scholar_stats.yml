@@ -1,88 +1,86 @@
 scholar_id: hSe42z0AAAAJ
-last_updated: '2026-11-29'
+last_updated: '2026-12-20'
 auto_updated: true
 stats:
-  total_citations: 1375
+  total_citations: 752
   citations_since_2020: 0
-  h_index: 10
+  h_index: 13
   h_index_since_2020: 0
   i10_index: 0
   i10_index_since_2020: 0
 top_cited:
-- title: On evaluation metrics for medical applications of artificial intelligence
-  authors: Steven Hicks; I. Strümke; V. Thambawita; Malek Hammou; M. Riegler et al.
+- title: DeepFake electrocardiograms using generative adversarial networks are the
+    beginning of the end for privacy issues in medicine
+  authors: V. Thambawita; J. Isaksen; Steven Hicks; J. Ghouse; G. Ahlberg et al.
   venue: Scientific Reports
   year: 2021
-  citations: 958
-  scholar_url: https://scholar.google.com/scholar?q=On+evaluation+metrics+for+medical+applications+of+artificial+intelligence
-- title: 'Impact of Image Resolution on Deep Learning Performance in Endoscopy Image
-    Classification: An Experimental Study Using a Large Dataset of Endoscopic Images'
-  authors: V. Thambawita; I. Strümke; Steven Hicks; P. Halvorsen; S. Parasa et al.
-  venue: Diagnostics
-  year: 2021
-  citations: 130
-  scholar_url: https://scholar.google.com/scholar?q=Impact+of+Image+Resolution+on+Deep+Learning+Performance+in+Endoscopy+Image+Class
-- title: Explaining deep neural networks for knowledge discovery in electrocardiogram
-    analysis
-  authors: Steven Hicks; J. Isaksen; V. Thambawita; J. Ghouse; G. Ahlberg et al.
+  citations: 115
+  scholar_url: https://scholar.google.com/scholar?q=DeepFake+electrocardiograms+using+generative+adversarial+networks+are+the+beginn
+- title: Assessing generalisability of deep learning-based polyp detection and segmentation
+    methods through a computer vision challenge
+  authors: Sharib Ali; N. Ghatwary; Debesh Jha; Ece Isik-Polat; G. Polat et al.
   venue: Scientific Reports
-  year: 2021
-  citations: 83
-  scholar_url: https://scholar.google.com/scholar?q=Explaining+deep+neural+networks+for+knowledge+discovery+in+electrocardiogram+ana
-- title: 'Kvasir-VQA: A Text-Image Pair GI Tract Dataset'
-  authors: Sushant Gautam; A. Storås; Cise Midoglu; Steven Hicks; V. Thambawita et
-    al.
-  venue: Proceedings of the First International Workshop on Vision-Language Models
-    for Biomedical Applications
-  year: 2024
-  citations: 50
-  scholar_url: https://scholar.google.com/scholar?q=Kvasir-VQA:+A+Text-Image+Pair+GI+Tract+Dataset
-- title: 'Automated Event Detection and Classification in Soccer: The Potential of
-    Using Multiple Modalities'
-  authors: Olav Andre Nergård Rongved; Markus Stige; Steven Hicks; V. Thambawita;
-    Cise Midoglu et al.
-  venue: Machine Learning and Knowledge Extraction
-  year: 2021
-  citations: 34
-  scholar_url: https://scholar.google.com/scholar?q=Automated+Event+Detection+and+Classification+in+Soccer:+The+Potential+of+Using+M
-- title: Synthesizing a Talking Child Avatar to Train Interviewers Working with Maltreated
-    Children
-  authors: Pegah Salehi; Syed Zohaib Hassan; Myrthe Lammerse; S. S. Sabet; Ingvild
-    Riiser et al.
-  venue: Big Data and Cognitive Computing
   year: 2022
-  citations: 29
-  scholar_url: https://scholar.google.com/scholar?q=Synthesizing+a+Talking+Child+Avatar+to+Train+Interviewers+Working+with+Maltreate
-- title: Evaluating the feasibility of 12-lead electrocardiogram reconstruction from
-    limited leads using deep learning
-  authors: Oriana Presacan; Alexandru Dorobanţiu; J. Isaksen; Tobias Willi; C. Graff
-    et al.
-  venue: Communications Medicine
-  year: 2025
-  citations: 23
-  scholar_url: https://scholar.google.com/scholar?q=Evaluating+the+feasibility+of+12-lead+electrocardiogram+reconstruction+from+limi
-- title: AI-Based Video Clipping of Soccer Events
-  authors: J. O. Valand; Haris Kadragic; Steven Hicks; V. Thambawita; Cise Midoglu
-    et al.
-  venue: Machine Learning and Knowledge Extraction
+  citations: 114
+  scholar_url: https://scholar.google.com/scholar?q=Assessing+generalisability+of+deep+learning-based+polyp+detection+and+segmentati
+- title: Meta-learning with implicit gradients in a few-shot setting for medical image
+    segmentation
+  authors: Rabindra Khadka; Debesh Jha; Steven Hicks; V. Thambawita; M. Riegler et
+    al.
+  venue: Comput. Biol. Medicine
   year: 2021
-  citations: 17
-  scholar_url: https://scholar.google.com/scholar?q=AI-Based+Video+Clipping+of+Soccer+Events
-- title: 'GridHTM: Grid-Based Hierarchical Temporal Memory for Anomaly Detection in
-    Videos'
-  authors: Vladimir Monakhov; V. Thambawita; P. Halvorsen; M. Riegler
-  venue: Italian National Conference on Sensors
+  citations: 79
+  scholar_url: https://scholar.google.com/scholar?q=Meta-learning+with+implicit+gradients+in+a+few-shot+setting+for+medical+image+se
+- title: 'Overview of the ImageCLEF 2024: Multimedia Retrieval in Medical Applications'
+  authors: B. Ionescu; Henning Müller; A. Dragulinescu; J. Rückert; Asma Ben Abacha
+    et al.
+  venue: Conference and Labs of the Evaluation Forum
+  year: 2024
+  citations: 49
+  scholar_url: https://scholar.google.com/scholar?q=Overview+of+the+ImageCLEF+2024:+Multimedia+Retrieval+in+Medical+Applications
+- title: 'Biomedical image analysis competitions: The state of current participation
+    practice'
+  authors: M. Eisenmann; A. Reinke; V. Weru; M. Tizabi; F. Isensee et al.
+  venue: arXiv.org
+  year: 2022
+  citations: 39
+  scholar_url: https://scholar.google.com/scholar?q=Biomedical+image+analysis+competitions:+The+state+of+current+participation+pract
+- title: 'Prediction of cardiovascular markers and diseases using retinal fundus images
+    and deep learning: a systematic scoping review'
+  authors: L. Li; A. Isaksen; B. Lebiecka-Johansen; K. Funck; V. Thambawita et al.
+  venue: medRxiv
+  year: 2024
+  citations: 34
+  scholar_url: https://scholar.google.com/scholar?q=Prediction+of+cardiovascular+markers+and+diseases+using+retinal+fundus+images+an
+- title: Overview of ImageCLEFmedical 2023 - Medical Visual Question Answering for
+    Gastrointestinal Tract
+  authors: Steven Hicks; A. Storås; P. Halvorsen; T. de Lange; M. Riegler et al.
+  venue: Conference and Labs of the Evaluation Forum
   year: 2023
-  citations: 12
-  scholar_url: https://scholar.google.com/scholar?q=GridHTM:+Grid-Based+Hierarchical+Temporal+Memory+for+Anomaly+Detection+in+Videos
-- title: 'DenPAR: Annotated Intra-Oral Periapical Radiographs Dataset for Machine
-    Learning'
-  authors: S. Rasnayaka; D. Leuke Bandara; Amali Jayasundara; R. Jayasinghe; Chathura
-    Wimalasiri et al.
-  venue: Scientific Data
-  year: 2025
-  citations: 11
-  scholar_url: https://scholar.google.com/scholar?q=DenPAR:+Annotated+Intra-Oral+Periapical+Radiographs+Dataset+for+Machine+Learning
+  citations: 31
+  scholar_url: https://scholar.google.com/scholar?q=Overview+of+ImageCLEFmedical+2023+-+Medical+Visual+Question+Answering+for+Gastro
+- title: 'Overview of ImageCLEF 2026: Multimodal Challenges in Medicine, Science,
+    Agritech, and Security'
+  authors: B. Ionescu; H. Müller; Dan-Cristian Stanciu; Andrei Radu; Radu-George Bolborici
+    et al.
+  venue: Conference and Labs of the Evaluation Forum
+  year: 2026
+  citations: 27
+  scholar_url: https://scholar.google.com/scholar?q=Overview+of+ImageCLEF+2026:+Multimodal+Challenges+in+Medicine,+Science,+Agritech
+- title: 'ImageCLEF 2026: Multimodal Challenges in Medicine, Science, Agritech, and
+    Security'
+  authors: B. Ionescu; Henning Müller; Dan-Cristian Stanciu; A. Radzhabov; A. S. D.
+    de Herrera et al.
+  venue: European Conference on Information Retrieval
+  year: 2026
+  citations: 24
+  scholar_url: https://scholar.google.com/scholar?q=ImageCLEF+2026:+Multimodal+Challenges+in+Medicine,+Science,+Agritech,+and+Securi
+- title: 'MedAI: Transparency in Medical Image Segmentation'
+  authors: Steven Hicks; Debesh Jha; V. Thambawita; P. Halvorsen; B. Singstad et al.
+  venue: Nordic Machine Intelligence
+  year: 2021
+  citations: 24
+  scholar_url: https://scholar.google.com/scholar?q=MedAI:+Transparency+in+Medical+Image+Segmentation
 highlights:
 - icon: fa-solid fa-database
   title: Large-Scale Datasets
